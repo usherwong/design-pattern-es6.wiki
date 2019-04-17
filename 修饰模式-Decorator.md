@@ -46,5 +46,5 @@ export default class MyReactComponent extends React.Component {}
 3. 让其带上光束手套，攻击力增加 50，变成 53；
 4. 最后让他增加“飞行”能力
 
-[点击这里看代码](xxx)
+[点击这里看代码](https://github.com/usherwong/design-pattern-es6/blob/master/src/decorator.js)
 
