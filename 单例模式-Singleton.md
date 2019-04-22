@@ -6,5 +6,5 @@
 
 单例模式比较简单,这里举例两个：
 1. 通用的单例例子，[这里](https://github.com/usherwong/design-pattern-es6/blob/master/src/Singleton.js)
-2. localStorage实现的缓存，实现最大缓存5M，超过5M按照日期删掉最早的纪录，更新缓存。[这里](https://github.com/usherwong/design-pattern-es6/blob/master/src/Singleton.js)
+2. localStorage实现的缓存，实现最大缓存1M，超过1M按照日期删掉最早的纪录，更新缓存。[这里](https://github.com/usherwong/design-pattern-es6/blob/master/src/Singleton.js)
 3. redux的Store
