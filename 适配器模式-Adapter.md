@@ -4,8 +4,8 @@
 # 应用场景举例
 ## 例子：去香港旅游，大陆插头想要在香港插线板可用
 > 说明：
-- 目标角色（Target）：大陆的电器插头
-- 源角色（Adaptee）: 港式的电器插头
-- 适配器角色（Adapter）: 把港式的电器插头转成更小大陆的电器插头，来适配大陆插座
+- 源角色（Adaptee）：大陆的电器插头
+- 目标角色（Target）: 港式的电器插头
+- 适配器角色（Adapter）: 转换器，把大陆插头转换为支持香港插头方法
 
 代码见[这里](https://github.com/usherwong/design-pattern-es6/blob/master/src/Adapter.js)
