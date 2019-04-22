@@ -8,7 +8,7 @@ Welcome to the design-pattern-es6 wiki!
 	- 工厂模式
 	- 原型模式
 - 结构型模式
-	- 适配器模式
+	- [适配器模式](https://github.com/usherwong/design-pattern-es6/wiki/%E9%80%82%E9%85%8D%E5%99%A8%E6%A8%A1%E5%BC%8F-Adapter)
 	- 桥接模式
 	- [装饰模式](https://github.com/usherwong/design-pattern-es6/wiki/%E4%BF%AE%E9%A5%B0%E6%A8%A1%E5%BC%8F-Decorator)
 	- 组合模式
