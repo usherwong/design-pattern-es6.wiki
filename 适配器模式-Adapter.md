@@ -8,4 +8,4 @@
 - 源角色（Adaptee）: 港式的电器插头
 - 适配器角色（Adapter）: 把港式的电器插头转成更小大陆的电器插头，来适配大陆插座
 
-代码见[这里](xxxx)
+代码见[这里](https://github.com/usherwong/design-pattern-es6/blob/master/src/Adapter.js)
