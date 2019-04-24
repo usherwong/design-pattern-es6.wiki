@@ -18,4 +18,4 @@
 
 # 举例
 
-[不同工厂创建不同类别产品](xxx)
+[不同工厂创建不同类别产品](https://github.com/usherwong/design-pattern-es6/blob/master/src/AbstractFactory.js)
