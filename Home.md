@@ -19,7 +19,7 @@ Welcome to the design-pattern-es6 wiki!
 - 行为型模式
 	- 模版方法模式
 	- 命令模式
-	- 迭代器模式
+	- [迭代器模式](https://github.com/usherwong/design-pattern-es6/wiki/%E8%BF%AD%E4%BB%A3%E5%99%A8%E6%A8%A1%E5%BC%8F-Iterator)
 	- 观察者模式
 	- 中介者模式
 	- 备忘录模式
