@@ -4,6 +4,10 @@
 
 # 适用场景 
 
-需要顺序访问一个组合内的多个对象的时候使用。
+需要顺序访问一个组合内的多个对象的时候使用。设计模式举例[点此](https://github.com/usherwong/design-pattern-es6/blob/master/src/Iterator.js)
+- for of 循环，代码点击[这里](https://github.com/usherwong/design-pattern-es6/blob/master/src/Symbol.Iterator.js)
+- 解构赋值
+- 扩展运算符
+- yield
+- ...
 
-# ES6上代码[举例](xxx)
