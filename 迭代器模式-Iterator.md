@@ -11,3 +11,4 @@
 - yield
 - ...
 
+> 强烈推荐阅读[阮一峰老师的ES6 Iterator 和 for of 章节](http://es6.ruanyifeng.com/#docs/iterator)
