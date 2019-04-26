@@ -9,5 +9,5 @@
 
 # 应用场景
 
-- [jQuery中的each](xxx)
-- [插件开发普通弹窗及错误处理弹窗](xxx)
+- [jQuery中的each](https://github.com/usherwong/design-pattern-es6/blob/master/src/Bridge.js)
+- [插件开发普通弹窗及错误处理弹窗](https://github.com/usherwong/design-pattern-es6/blob/master/src/Bridge.js)
