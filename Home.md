@@ -10,7 +10,7 @@ Welcome to the design-pattern-es6 wiki!
 
 - 结构型模式
 	- [适配器模式](https://github.com/usherwong/design-pattern-es6/wiki/%E9%80%82%E9%85%8D%E5%99%A8%E6%A8%A1%E5%BC%8F-Adapter)
-	- 桥接模式
+	- [桥接模式](https://github.com/usherwong/design-pattern-es6/wiki/%E6%A1%A5%E6%8E%A5%E6%A8%A1%E5%BC%8F-Bridge)
 	- [装饰模式](https://github.com/usherwong/design-pattern-es6/wiki/%E4%BF%AE%E9%A5%B0%E6%A8%A1%E5%BC%8F-Decorator)
 	- 组合模式
 	- [外观模式](https://github.com/usherwong/design-pattern-es6/wiki/%E5%A4%96%E8%A7%82%E6%A8%A1%E5%BC%8F-Facade)
