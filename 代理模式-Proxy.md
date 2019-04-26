@@ -15,7 +15,7 @@
 - Subject: 抽象主题角色
 - Proxy: 代理主题角色
 - RealSubject: 真实主题角色
-
+![Proxy pattern](https://design-patterns.readthedocs.io/zh_CN/latest/_images/Proxy.jpg)
 
 
 
