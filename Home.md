@@ -25,6 +25,6 @@ Welcome to the design-pattern-es6 wiki!
 	- 备忘录模式
 	- 解释器模式（Interpreter模式）
 	- 状态模式
-	- 策略模式
+	- [策略模式](https://github.com/usherwong/design-pattern-es6/wiki/%E7%AD%96%E7%95%A5%E6%A8%A1%E5%BC%8F-Strategy)
 	- 职责链模式(责任链模式)
 	- 访问者模式
