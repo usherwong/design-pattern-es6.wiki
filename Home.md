@@ -15,7 +15,7 @@ Welcome to the design-pattern-es6 wiki!
 	- 组合模式
 	- [外观模式](https://github.com/usherwong/design-pattern-es6/wiki/%E5%A4%96%E8%A7%82%E6%A8%A1%E5%BC%8F-Facade)
 	- 享元模式
-	- 代理模式
+	- [代理模式](https://github.com/usherwong/design-pattern-es6/wiki/%E4%BB%A3%E7%90%86%E6%A8%A1%E5%BC%8F-Proxy)
 - 行为型模式
 	- 模版方法模式
 	- 命令模式
