@@ -27,5 +27,9 @@
 图书馆有很多类别的书，包括历史，科技，和不对外的禁书。内部查阅都可以查，外部查阅就只能查到历史，科技的书目。对外的查阅就用Proxy实现。对于图书管理员查询可以用内部对象方法查询，对于客户只能用代理对象方法查询
 [代码](https://github.com/usherwong/design-pattern-es6/blob/master/src/Proxy.js)
 
+# 此外
+
+ES6提供了Proxy修改默认行为的元编程方式。具体见[阮大大ES6入门-Proxy](http://es6.ruanyifeng.com/#docs/proxy)
+
 
 
