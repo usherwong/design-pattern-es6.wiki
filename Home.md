@@ -13,7 +13,7 @@ Welcome to the design-pattern-es6 wiki!
 	- 桥接模式
 	- [装饰模式](https://github.com/usherwong/design-pattern-es6/wiki/%E4%BF%AE%E9%A5%B0%E6%A8%A1%E5%BC%8F-Decorator)
 	- 组合模式
-	- 外观模式
+	- [外观模式](https://github.com/usherwong/design-pattern-es6/wiki/%E5%A4%96%E8%A7%82%E6%A8%A1%E5%BC%8F-Facade)
 	- 享元模式
 	- 代理模式
 - 行为型模式
