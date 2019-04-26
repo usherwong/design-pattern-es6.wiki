@@ -6,6 +6,6 @@
 
 # 例子
 
-- [redux例子](xxx)
-- [Node中EventEmitter例子](xxx)
+- [redux例子](https://github.com/usherwong/design-pattern-es6/blob/master/src/ObserverRedux.js)
+- [Node中EventEmitter例子](https://github.com/usherwong/design-pattern-es6/blob/master/src/ObserverEventEmitter.js)
 
