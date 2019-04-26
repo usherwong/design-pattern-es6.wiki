@@ -6,5 +6,11 @@
 
 将算法的使用与算法的实现分离开来。
 
+# 角色[代码](xxxx)
+
+- Context: 环境类
+- Strategy: 抽象策略类
+- ConcreteStrategy: 具体策略类
+
 # 适用场景
 - [表单校验](xxx)
