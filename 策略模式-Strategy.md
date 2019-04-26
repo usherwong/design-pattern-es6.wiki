@@ -12,5 +12,7 @@
 - Strategy: 抽象策略类
 - ConcreteStrategy: 具体策略类
 
+> 说明： 定义一个 Context 类，在 Context 类的构造函数中判断执行哪一个策略。ConcreteStrategy类继承 Strategy 类实现具体的策略
+
 # 适用场景
 - [表单校验](xxx)
