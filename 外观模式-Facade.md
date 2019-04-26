@@ -27,4 +27,4 @@
 - 在层次化结构中，可以使用外观模式定义系统中每一层的入口，层与层之间不直接产生联系，而通过外观类建立联系，降低层之间的耦合度。
 
 # 代码实现
-[这里](xxxx)
+[这里](https://github.com/usherwong/design-pattern-es6/blob/master/src/Facade.js)
