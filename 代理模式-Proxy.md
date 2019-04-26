@@ -18,6 +18,14 @@
 
 ![Proxy pattern](https://design-patterns.readthedocs.io/zh_CN/latest/_images/Proxy.jpg)
 
+# 和Adapter模式的对比
+
+他们放在一起有很强的相似性，可以看具体例子对比。但目的是不一样的，Adapter适配器模式目的是对源接口的适配，Proxy模式是对源接口的过滤及处理；
+
+# 举例
+
+图书馆有很多类别的书，包括历史，科技，和不对外的禁书。内部查阅都可以查，外部查阅就只能查到历史，科技的书目。对外的查阅就用Proxy实现。
+[代码](xxx)
 
 
 
