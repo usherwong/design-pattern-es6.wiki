@@ -6,7 +6,7 @@
 
 将算法的使用与算法的实现分离开来。
 
-# 角色[代码](xxxx)
+# 角色[代码](https://github.com/usherwong/design-pattern-es6/blob/master/src/Strategy.js)
 
 - Context: 环境类
 - Strategy: 抽象策略类
