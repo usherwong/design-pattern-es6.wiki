@@ -13,4 +13,8 @@
 # 经典场景
 
 - 事件委托
-- iPhone生产线制造iPhone[代码](xxx)
+- iPhone生产线制造iPhone[代码](https://github.com/usherwong/design-pattern-es6/blob/master/src/Flyweight.js)
+
+# 占用内存对比
+
+![diff Flyweight](https://github.com/usherwong/design-pattern-es6/blob/master/assets/diff.png?raw=true)
