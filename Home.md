@@ -14,7 +14,7 @@ Welcome to the design-pattern-es6 wiki!
 	- [装饰模式](https://github.com/usherwong/design-pattern-es6/wiki/%E4%BF%AE%E9%A5%B0%E6%A8%A1%E5%BC%8F-Decorator)
 	- [组合模式](https://github.com/usherwong/design-pattern-es6/wiki/%E7%BB%84%E5%90%88%E6%A8%A1%E5%BC%8F-Composite)
 	- [外观模式](https://github.com/usherwong/design-pattern-es6/wiki/%E5%A4%96%E8%A7%82%E6%A8%A1%E5%BC%8F-Facade)
-	- 享元模式
+	- [享元模式](https://github.com/usherwong/design-pattern-es6/wiki/%E4%BA%AB%E5%85%83%E6%A8%A1%E5%BC%8F-Flyweight)
 	- [代理模式](https://github.com/usherwong/design-pattern-es6/wiki/%E4%BB%A3%E7%90%86%E6%A8%A1%E5%BC%8F-Proxy)
 - 行为型模式
 	- 模版方法模式
